@@ -1,6 +1,7 @@
 # 🩺 MedTerminal Cardio-Toracico (v2.0)
 
 [![Live Production](https://img.shields.io/badge/Vercel-Live%20Deployment-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://cardio-thoracic-medterminal.vercel.app)
+[![Listed in Awesome-PWA](https://img.shields.io/badge/Awesome--PWA-Listed-fc60a8?style=for-the-badge&logo=pwa&logoColor=white)](https://github.com/hemanth/awesome-pwa/commit/7d9116f)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 [![Status: 100% Free & No-Profit](https://img.shields.io/badge/Status-100%25%20Free%20%26%20No--Profit-gold?style=for-the-badge)](LICENSE)
 [![MDR 2017/745 Educational OER](https://img.shields.io/badge/MDR%202017%2F745-Educational%20OER-blue?style=for-the-badge)](LICENSE)
